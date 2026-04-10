@@ -1,0 +1,5 @@
+{
+  "name": "猫猫感情判定所 (Cat Judge)",
+  "description": "一个基于猫猫视角的感情判定网站，由猫猫法官为您断案。",
+  "requestFramePermissions": []
+}
