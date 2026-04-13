@@ -18,7 +18,7 @@ import {
 import { GoogleGenAI } from "@google/genai";
 
 // Initialize Gemini
-const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY || "" });
+const ai = new GoogleGenAI({ apiKey: "AIzaSyCP3XiTUbEcfDiMqk0FaMhL5JVX3pvI_y8" });
 
 interface Judgment {
  verdict: string;
